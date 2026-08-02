@@ -102,7 +102,7 @@ Key Learnings
 * The "Pause, Verify, Report" principle for handling suspicious messages
 
 Author
-Ahtasham Ul Haq
+Iqra Arbab
 BS Cyber Security Student
 UET Taxila
 
